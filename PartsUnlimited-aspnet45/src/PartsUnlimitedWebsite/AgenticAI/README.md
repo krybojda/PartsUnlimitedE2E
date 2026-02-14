@@ -1,0 +1,1 @@
+To jest readme.md. folderu projekt PartUnlimitedE2E.
