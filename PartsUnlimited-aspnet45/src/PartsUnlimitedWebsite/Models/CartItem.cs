@@ -1,7 +1,7 @@
 ﻿using System;
 using System.ComponentModel.DataAnnotations;
 
-namespace PartsUnlimited.Models // ILineItem is used by both CartItem and OrderDetail, so it is defined in the Models folder
+namespace PartsUnlimited.Models // Second change: The CartItem class is defined within the PartsUnlimited.Models namespace, which is a common practice in C# to organize related classes and avoid naming conflicts. This namespace likely contains other model classes that represent different entities in the Parts Unlimited application, such as products, orders, and customers.
 {
     public class CartItem : ILineItem // CartItem is used to represent an item in the shopping cart, and it implements the ILineItem interface which defines common properties for line items in both the cart and orders.
     {
